@@ -1,0 +1,156 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial;
+}
+
+body{
+  background:white;
+  color:black;
+  transition:0.3s;
+}
+
+/* DARK MODE */
+body.dark{
+  background:#121212;
+  color:white;
+}
+
+/* NAVBAR */
+.navbar{
+    width: 100%;
+    position: fixed;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px;
+  background:#333;
+  color:white;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+}
+
+/* ICONS */
+.menu-icon, .close-icon{
+   
+  font-size:25px;
+  cursor:pointer;
+  display:none;
+}
+
+#dark-toggle{
+  padding:5px;
+  cursor:pointer;
+}
+
+/* SECTIONS */
+section{
+  padding:50px 20px;
+  text-align:center;
+}
+
+/* HOME IMAGE */
+.yin img{
+  width:150px;
+  border-radius:50%;
+  margin-top: 20px;
+}
+.yin span{
+  color: aqua;
+}
+
+/* ABOUT */
+.body{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.image img{
+  width:200px;
+}
+
+/* SKILLS */
+.skills span{
+  display:inline-block;
+  margin:10px;
+  padding:10px;
+  background:#444;
+  color:white;
+  border-radius:5px;
+}
+
+/* PROJECTS */
+.projects button{
+  margin:10px;
+  padding:10px;
+}
+
+/* FAVORITES */
+.colect{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+  nav{
+    position:absolute;
+    top:60px;
+    right:0;
+    background:#333;
+    width:200px;
+    display:none;
+    flex-direction:column;
+  }
+
+  nav ul{
+    flex-direction:column;
+  }
+
+  nav ul li{
+    padding:10px;
+  }
+
+  .menu-icon{
+     float: right;
+    display:block;
+  }
+
+  .show{
+    display:flex;
+  }
+}/* HIDE menu & close icon on LARGE screens */
+.menu-icon,
+.close-icon{
+  display: none;
+}
+
+/* SHOW ONLY on SMALL screens */
+@media (max-width: 768px){
+
+  .menu-icon{
+     float: right;
+    display: block;
+  }
+
+  .close-icon{
+     float: right;
+    display: none; /* shown only when clicked */
+  }
+}
